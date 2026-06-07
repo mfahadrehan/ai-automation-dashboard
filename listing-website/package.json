@@ -1,0 +1,16 @@
+{
+  "name": "upwork-listing-website",
+  "version": "1.0.0",
+  "description": "Public listing website for products, blogs and services",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^4.19.2",
+    "pg": "^8.13.3"
+  }
+}

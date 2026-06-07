@@ -1,0 +1,103 @@
+[
+    {
+        "domain": ".chatgpt.com",
+        "expirationDate": 1761129291.585619,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "_puid",
+        "path": "/",
+        "sameSite": "lax",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "user-UIsJDWxwPV26fVJtSvQjPMOl:1760524491-9JmutQwa7JW%2BHxl5nDGvAzCW8%2F8jfzdQxu1tQTFCBmc%3D"
+    },
+    {
+        "domain": ".chatgpt.com",
+        "expirationDate": 1768336811.988776,
+        "hostOnly": false,
+        "httpOnly": true,
+        "name": "__Secure-next-auth.session-token",
+        "path": "/",
+        "sameSite": "lax",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..UPSLjkiZRlEMEoms.L25QIekKLobQBd4SIgLATtuc-wG1JEsmlC8Ib4plBE3-vcbLBFQOpBCPSW-cY5NIRKIfOgKuhBpPvWl1Mu_OQfdggGCnrx69CpI0n9dlod_56znrno5AHoC7GPK0f-ecK5ZCkcgT4sQyN5_O03c6RLEHv0lnnr2XgtW6siURbNhOXd3MHEXlArvUX7e4cAsN6Xp6iS3DbcFxpnGJ1RBF2Q3mKvUNrxPS9pnc3-KvJixmjdMcdZygyJ3-9QZNCeW9gwU8dk2cpg1yV_kWAFDLKQmXXJyCQwH282mybWlaFsu2FNZ6aZJlE4h1gZoOFk7mqxia_IEP-l6OOtuwjKeSwscRRfe19R7ZhIdxt0jR557gBjW4I6QyudalMFCFMcis_QSuMZev4O4ZeJTJ9GCMHe-MXie1phtmnQg8E0ysiB0k0QZ9RKDyhpH0M4n5u9koRewY5JPK_TbguVqngz9xX3c6CzD_-J-mNQmCDk6LKphxNBns1c1cQTdY_-jPNHLfeyjiPleSCg8wFYplJ4CyvFIS0AasGtLpBOM6PIehnWibjNvPB725Z6hKOlM4uGipD3JTaQNoyPkQw_xlFYjplCZjGft4wQNlda9uiFcacsJOZvTQWb8TyHV-gtdpHMERWw0QtHx8guswUb73grQaeUpwmvHxhMthLnjQXbbye1A1yOrNf3HFxEWU6TXuNUkVzwBsC-MK3E-1BxOdZ72Us4VZ-KGD3gpJAmL8DfllDnE8IQpQ4poYI8pTJgk6Tli61c1wFlGSUIgqIgUEe_YKlyz_Lwk9GG7UPj5tDAsO2wqq72-atkBamR0pc9K6IYhVGJhueKnST2SkkCdq02oOZ90hZzLDAvn7woR9TUNHT75WwlZi3b8EnRzeo8zwg2P1HsYn0csNvl4ntFrfgGBWVcQyURxf8sLaloCkAssRBaSB3URed1gq9FJOERkqtsjFsy-rov_g4N-qpt5LUilUH06HNsF6sKbRF-3KWmCSAj9F4cyRYY1XFTRwUpzUlMzQ4blcw82or5O7FGAhjfwITzxuEHJsiB-K_lyU301UXiXbqEr_Wck8tC_uXJalD13NEIqhkRHscIylKDraPUvLjt5o8Nq7eTYTlYuihH3FDstISDMYH39JMr0s4IS65j0gr9kR280fBjqLDBBSfc0AxBqLzNi3-inYlCoCE6MIAfn3F5HTi1IwUNXPPcON2wYxZvM9tdxFzJH0_p_2mGAxGwe63NmJrEhrwJCwWWr4ItBOg3x3qem_pP-mti4wUVSYgpP4wUA1EcdFVw_9TN3NhSxX8ainpnLENuUNotmqT5367Qf51cMCOq1Cagj0y9ApOjj5O_uL9gpFz4D-N72YX1e-SSI5b90i6FxRxe2V8GcdF0fTtmcPXb8yfKXACw-hSt0YcJ8CQE86i70uI1ZRiACaY6TrGS-2Rj5SygcMO7dUA8BGySsyzFrwXIoZyyy38DiGd0HTXx5nVwAVlhlxagw0enYObL40OFxA0Q9Col4VoCpKAq8GRKpOk62vgb7SKHChW3TcocAVFM0dHs8If5fFssTS2J4PM-qvUdFmvuN42V_7_w7jDDLcYHiVpbJ3EtnQzciR6KJyGxXQQRfku4uxEWR8squg8mOfI4vz-FmPyc4IEtEBuDsNGrAjrNsix0Q8bg1A72RF-T20N2OzknvbIv5BawC9mzLuNhjrn0KOe-K-l-bufXcL5hE2v71NkR0QYUp8s-QvSXn7BvH-6Ts4NqnFv3depJw4sx6OUUHo1OeNDv8YNUGOUiWHfproAKY4Z5tSaIBS5lxvptmzFge-We4Ieth1b0LbjdqPLx2Nw6NqkoDQbdo1tn_rOnQZAlHdJGm4_LjPPq4Iplf7LheNTIt4ZjnxUnBRCuVs8c5oKFPIynVX34h_L7DBec_plPbVFN6xteWvlbADs4U4ldSRNp-CqPY_tl_XlpSvNjm4960ti3VCDCg4hC3ai_fLiZXBttKL8CJBlRdrNl9H-GDftZNvIi-hjJq77Zw5qAYuFEPpLex5vy9E2GXSkOW89WzF6MkN222YaOWb15DBmJkMHi3HxicErCI0NYt2rQiXAP42t_WtsZW2ZkmZTP-owu5uh9aqBq1t9whseB09saEJdJtDv9NiQRyNXgJ5mPc4pgijEKt5_mJCTObL0AjP_3q2jSxsWCycotQApeZdhyadfzZBbWK2rafR6I7GA8gZ5amT0z1djgjxk9hq8UDd-ynRfF2-bm5MJpVP0evIPCwO-9z3wJZY9eFD7V1h91NDkJH1XzUPRQs4SChWz7jPh5NEf-DA_4Usg7ea59oXFkifpxY5JiADNPqD-8noJ5e76QR56gGYAfJ66xKQeEgE392fQ1fv3A_lJgsMZ2Sm1Nw1Hz8349d9QSfBk0QiGVJ7XhdoBhewESfZ06fEvqBoF2TLWCLxaqaLBnolJcULjwY1DAARxKLpTDJsvX0WbmEU1vna4ZtkBHLfa-RY8jDXUAvQrEGPRGtFAuYsEosJlj39TpYDEP6XQO6Kv5KltnCVVZa2z5eqr270cjtB2LwvEwjIcTHuI8tJOGZgxMcshXc7B9tgjPcxbX7bzHDvTyJEIltf2JFGZHitCEHdXH-SpcZy_lTH6lxnImlEzgRY62amxdx6Rig_jKIkSD0oc-VGlkIeYZxtyws__6BbIeKYuEbDnqzkMWquC5X5OleySoTRUNb29xBJ_CpW0bLr_H2BgE65zy80M2N1GTMLKNTec2QInxLOImrVByZfTtiCjuZLvWayh0kS3gqfLJ08R61eXlITSF10Xux37Zf2F6e04Kl5UPAuD7V7xbNXZkJns_03Ws8Sq8aVDg6EN51sn82zLvJNOCYXdSFzdnrq71lBojiw7KEbgU8N0W7Ixjt2Dudhw5rWOESgUwLCcc2y2_on722LPsURr2V-UgWNxrY0uVyENb8KWWaRqS2q3nu6Arpzzpe26JmX9OZMS3kM6CYjUbayXxJwp0f-wTyQhHHVvcNU0DRbYoYxv_sXbd-rD_z5aRGEM4sv_GNgjHCAKyzJm2juYeQ2J97AT1I6tfNFGbA7AOXi3BUjlJYTEBHuFEyAJm5lvfcP-NsE39X4AxfnQiB5Q6zo5w.6z3fWjJ34obFsx91OuMS9A"
+    },
+    {
+        "domain": "chatgpt.com",
+        "expirationDate": 1760566188.220064,
+        "hostOnly": true,
+        "httpOnly": true,
+        "name": "__cflb",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "0H28vzvP5FJafnkHxihCMP6FYS23u4L96fzUX4ym3oh"
+    },
+    {
+        "domain": ".chatgpt.com",
+        "expirationDate": 1760564388.219147,
+        "hostOnly": false,
+        "httpOnly": true,
+        "name": "__cf_bm",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "qEIZoJeY7txw4t8dvW5OGrQpu57Dovw_uQRGjx1suXY-1760562588-1.0.1.1-pPEnqFF63_wZPA81LSg3Au.N4EVYszVR9Q6DtWauOi93t1wbutWS4hoc_UhW9l49Zj3VcgRejP7VGiTe68Vmq3UhL.d.j_FhBXox9TeRisk"
+    },
+    {
+        "domain": ".chatgpt.com",
+        "hostOnly": false,
+        "httpOnly": true,
+        "name": "_cfuvid",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": true,
+        "storeId": null,
+        "value": "Uosi02Xx6zvOF1A5dm_6zCCe9J9UWXRJJhYjG_uhUcI-1760541793403-0.0.1.1-604800000"
+    },
+    {
+        "domain": ".chatgpt.com",
+        "expirationDate": 1792096820.771941,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "oai-sc",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "0gAAAAABo8Aa0uJmHYIlzA6HLVbixCudousYkxxjrxiUHKeYaeEe_GsVpIE7glPpYwgHQCHzMTpg9nbb9nI64M5X-1SLj2yXdOhdmgW5HYg_ljLlHg72rdV5biCiqF7VbrdnAA5r5njGVScl-2QnU8LpdE1u6gtFNFzejPbJ7rT4mciMUSxQPOUqMmtRv7kK0jrpnqxBcLpP0CI3xKN4zCxiBkLUCtku_L7y27qRu0STYoGihjvUtlrc"
+    },
+    {
+        "domain": "chatgpt.com",
+        "hostOnly": true,
+        "httpOnly": true,
+        "name": "__Host-next-auth.csrf-token",
+        "path": "/",
+        "sameSite": "lax",
+        "secure": true,
+        "session": true,
+        "storeId": null,
+        "value": "0a538937638d51a8e6137e23f58a89ae13313b989025ff69ec145ce6a99d5a74%7Ceb3975e97ee8ab51dcb7169c4908368053b83b6b4b8746c3d90c6a4522d28cbb"
+    },
+    {
+        "domain": "chatgpt.com",
+        "hostOnly": true,
+        "httpOnly": true,
+        "name": "__Secure-next-auth.callback-url",
+        "path": "/",
+        "sameSite": "lax",
+        "secure": true,
+        "session": true,
+        "storeId": null,
+        "value": "https%3A%2F%2Fchatgpt.com%2F"
+    }
+]

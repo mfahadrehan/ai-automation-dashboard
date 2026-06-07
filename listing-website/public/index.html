@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BitBash — Products, Blogs & Services</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>⚡ BitBash</h1>
+      <p class="tagline">Automation · Scraping · Web Tools</p>
+      <nav>
+        <a href="/products-page">Products</a>
+        <a href="/blogs-page">Blog</a>
+        <a href="/services-page">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>We build what you need.</h2>
+      <p>From custom scrapers to full automation pipelines — discover our latest work and services.</p>
+      <div class="cta-row">
+        <a href="/products-page" class="btn">Browse Products</a>
+        <a href="/services-page" class="btn btn-outline">Our Services</a>
+      </div>
+    </section>
+
+    <section class="stats" id="stats">
+      <div class="stat-card">
+        <span class="stat-num" id="products-count">—</span>
+        <span class="stat-label">Products</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" id="blogs-count">—</span>
+        <span class="stat-label">Blog Articles</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" id="services-count">—</span>
+        <span class="stat-label">Services</span>
+      </div>
+    </section>
+
+    <section class="recent">
+      <h3>Latest Products</h3>
+      <div class="card-grid" id="latest-products"><p class="loading">Loading…</p></div>
+
+      <h3>Latest Blog Posts</h3>
+      <div class="card-grid" id="latest-blogs"><p class="loading">Loading…</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 BitBash · <a href="mailto:sale@bitbash.dev">sale@bitbash.dev</a></p>
+    </div>
+  </footer>
+
+  <script>
+    async function loadStats() {
+      const [p, b, s] = await Promise.all([
+        fetch('/products?limit=3').then(r => r.json()),
+        fetch('/blogs?limit=3').then(r => r.json()),
+        fetch('/services?limit=3').then(r => r.json()),
+      ]);
+
+      document.getElementById('products-count').textContent = p.count ?? 0;
+      document.getElementById('blogs-count').textContent    = b.count ?? 0;
+      document.getElementById('services-count').textContent = s.count ?? 0;
+
+      renderCards(document.getElementById('latest-products'), p.data, 'product');
+      renderCards(document.getElementById('latest-blogs'),    b.data, 'blog');
+    }
+
+    function renderCards(container, items, type) {
+      if (!items || items.length === 0) {
+        container.innerHTML = '<p class="empty">Nothing yet — check back soon.</p>';
+        return;
+      }
+      container.innerHTML = items.map(item => `
+        <div class="card">
+          <h4>${type === 'blog' ? item.title : item.name}</h4>
+          <p>${(item.description || item.content || '').substring(0, 120)}…</p>
+        </div>
+      `).join('');
+    }
+
+    loadStats().catch(console.error);
+  </script>
+</body>
+</html>

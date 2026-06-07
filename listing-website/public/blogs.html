@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — BitBash</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1><a href="/" style="color:inherit;text-decoration:none">⚡ BitBash</a></h1>
+      <nav>
+        <a href="/products-page">Products</a>
+        <a href="/blogs-page" style="color:var(--text)">Blog</a>
+        <a href="/services-page">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h2>📝 Blog</h2>
+      <p>Technical articles on automation, scraping, and web tools.</p>
+    </div>
+
+    <!-- list view -->
+    <div id="blogs-list"></div>
+
+    <!-- detail view (hidden until card clicked) -->
+    <div id="blog-detail" style="display:none">
+      <button id="back-btn" class="btn btn-outline" style="margin-bottom:20px">← Back to list</button>
+      <h2 id="detail-title"></h2>
+      <div class="tag" id="detail-date"></div>
+      <div class="full-content" id="detail-content"></div>
+    </div>
+  </main>
+
+  <footer><div class="container"><p>© 2025 BitBash</p></div></footer>
+
+  <script>
+    let allBlogs = [];
+
+    async function load() {
+      const res  = await fetch('/blogs?limit=100');
+      const json = await res.json();
+      allBlogs   = json.data || [];
+      renderList(allBlogs);
+    }
+
+    function renderList(blogs) {
+      document.getElementById('blog-detail').style.display = 'none';
+      const list = document.getElementById('blogs-list');
+
+      if (blogs.length === 0) {
+        list.innerHTML = '<p class="empty">No articles yet. Check back soon!</p>';
+        return;
+      }
+
+      list.style.display = '';
+      list.innerHTML = `<div class="card-grid">${blogs.map((b, i) => `
+        <div class="card" data-idx="${i}" style="cursor:pointer">
+          <span class="badge">Article</span>
+          <h4>${escape(b.title)}</h4>
+          <p>${escape((b.content || '').substring(0, 130))}…</p>
+          <div class="date">${new Date(b.created_at).toLocaleDateString()}</div>
+        </div>
+      `).join('')}</div>`;
+
+      list.querySelectorAll('.card').forEach(card => {
+        card.addEventListener('click', () => showDetail(parseInt(card.dataset.idx)));
+      });
+    }
+
+    function showDetail(idx) {
+      const b = allBlogs[idx];
+      document.getElementById('blogs-list').style.display = 'none';
+      document.getElementById('detail-title').textContent = b.title;
+      document.getElementById('detail-date').textContent  = new Date(b.created_at).toLocaleDateString();
+      document.getElementById('detail-content').textContent = b.content || '';
+      document.getElementById('blog-detail').style.display = 'block';
+    }
+
+    document.getElementById('back-btn').addEventListener('click', () => renderList(allBlogs));
+
+    function escape(str) {
+      const d = document.createElement('div');
+      d.textContent = str;
+      return d.innerHTML;
+    }
+
+    load().catch(console.error);
+  </script>
+</body>
+</html>

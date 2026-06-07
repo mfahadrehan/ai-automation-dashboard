@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — BitBash</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1><a href="/" style="color:inherit;text-decoration:none">⚡ BitBash</a></h1>
+      <nav>
+        <a href="/products-page" style="color:var(--text)">Products</a>
+        <a href="/blogs-page">Blog</a>
+        <a href="/services-page">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h2>📦 Products</h2>
+      <p>Productized solutions built from real client needs.</p>
+    </div>
+    <div class="card-grid" id="products-grid"><p class="loading">Loading products…</p></div>
+  </main>
+
+  <footer><div class="container"><p>© 2025 BitBash</p></div></footer>
+
+  <script>
+    async function load() {
+      const res  = await fetch('/products?limit=100');
+      const json = await res.json();
+      const grid = document.getElementById('products-grid');
+
+      if (!json.data || json.data.length === 0) {
+        grid.innerHTML = '<p class="empty">No products yet. Check back soon!</p>';
+        return;
+      }
+
+      grid.innerHTML = json.data.map(p => `
+        <div class="card">
+          <span class="badge">Product</span>
+          <h4>${escape(p.name)}</h4>
+          <p>${escape(p.description || '')}</p>
+          <div class="date">${new Date(p.created_at).toLocaleDateString()}</div>
+        </div>
+      `).join('');
+    }
+
+    function escape(str) {
+      const d = document.createElement('div');
+      d.textContent = str;
+      return d.innerHTML;
+    }
+
+    load().catch(console.error);
+  </script>
+</body>
+</html>

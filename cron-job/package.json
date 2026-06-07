@@ -1,0 +1,16 @@
+{
+  "name": "upwork-cron-sync",
+  "version": "1.0.0",
+  "description": "Cron job: syncs main DB → listing website DB every 15 min",
+  "main": "sync.js",
+  "type": "module",
+  "scripts": {
+    "start": "node sync.js",
+    "trigger": "node sync.js --once"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "pg": "^8.13.3"
+  }
+}
